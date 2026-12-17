@@ -1,16 +1,16 @@
-## Hi there 👋
+# 夏至 · 领了么 Taofai
 
-<!--
-**wodeai956-ops/wodeai956-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+维护 [领了么 Taofai](https://taofai.com) —— 一个专测免费资源的中文指南站：免费 GPU、免费 VPS、免费 AI API、eSIM 号卡，每条都对照官方页面核实，标注额度、条件与核实日期。
 
-Here are some ideas to get you started:
+## 在维护的仓库
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [awesome-free-ai-resources](https://github.com/wodeai956-ops/awesome-free-ai-resources) — 644 条已核实免费资源清单（中英双语，每日同步）
+- [free-ai-resources](https://github.com/wodeai956-ops/free-ai-resources) — 同一份清单的机器可读数据集（JSON / CSV）＋ AI 额度重置事件数据
+
+## 站内
+
+- 资源库：https://taofai.com/resources
+- 额度重置记录：https://taofai.com/resets
+- 让 AI 直接帮你领：https://taofai.com/ai-prompts
+
+联系：zhi@muse.ai
